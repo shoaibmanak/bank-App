@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <section class="home">
+        <h1>Hello,I'm a web Developer</h1>
+        <p>I Build responsive websites using HTML,CSS and Javascript</p>
+        <button>View Projects</button>
+    </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am Passionate about Web development and enjoy building responsive websites and solving 
+            real-world problems through code.
+        </p>
+    </section>
+    <section id="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Javascript</div>
+        <div class="skill">React</div>
+        <div class="skill">MYSQL</div>
+    </section>
+    <div class="projects">
+        <h3>Weather App</h3>
+        <p>Weather application using OpenWeather API.</p>
+        <h3>Calculator</h3>
+        <h3>Sign Up Form</h3>
+        <button>View Project</button>
+    </div>
+    <a href="resume.pdf" download>Downlaod Resume</a>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button>Send Me</button>
+    </form>
+</body>
+</html>
